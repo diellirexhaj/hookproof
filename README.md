@@ -29,6 +29,9 @@ Unofficial. Not affiliated with or endorsed by Anthropic.
 
 ## Install
 
+Download a program for Linux, Windows or macOS from the
+[latest release](https://github.com/diellirexhaj/hookproof/releases/latest), or build it:
+
 ```sh
 cargo install --git https://github.com/diellirexhaj/hookproof
 ```
