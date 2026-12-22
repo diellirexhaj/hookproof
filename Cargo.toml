@@ -1,0 +1,26 @@
+[package]
+name = "hookproof"
+version = "0.1.0"
+edition = "2024"
+description = "Test runner and linter for Claude Code hooks: fire simulated events, assert decisions, find hooks that fail open"
+license = "MIT"
+repository = "https://github.com/diellirexhaj/hookproof"
+readme = "README.md"
+keywords = ["claude-code", "hooks", "testing", "lint", "cli"]
+categories = ["command-line-utilities", "development-tools::testing"]
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive", "env"] }
+ignore = "0.4.35"
+process-wrap = { version = "11.1.0", default-features = false, features = ["std", "job-object", "kill-on-drop", "process-session"] }
+regress = "0.12.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+tempfile = "3.27.0"
+toml = "1.2.3"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
